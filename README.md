@@ -199,6 +199,7 @@ Single-turn work, included **only** so the objectives used throughout this list 
 | [Search-E1: Self-Distillation Drives Self-Evolution in Search-Augmented Reasoning](https://arxiv.org/abs/2605.22511) | Search-E1 | 2026-05 | - | arXiv |
 | [Teach it to stop, not just to click](https://arxiv.org/abs/2607.17136) | SA-OPSD | 2026-07 | - | arXiv |
 | [Why Does Feedback-Augmented Self-Distillation Fail to Improve Retrieval-Interleaved Search Agents?](https://arxiv.org/abs/2607.17558) | FA-SD | 2026-07 | - | arXiv |
+| [ReMynd](https://remyndai.com) | Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent. | - | - | - |
 
 ### 8️⃣ Benchmarks, Environments and Frameworks
 
