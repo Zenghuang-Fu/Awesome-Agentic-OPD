@@ -178,6 +178,7 @@ Single-turn work, included **only** so the objectives used throughout this list 
 | [The Physics of Multi-Turn Long-Horizon Planning: From Pre-training to Post-training via Single- and Multi-Teacher On-Policy Agentic Distillation](https://arxiv.org/abs/2607.24720) | MOPD | 2026-07 | - | arXiv |
 | [Cross-Domain Hybrid OPD for Generalizable Search Agents](https://arxiv.org/abs/2608.02101) | Yuanbao Search Agent | 2026-08 | - | arXiv |
 | [Rethinking Self-Distillation for Multi-Teacher Capability Merging](https://arxiv.org/abs/2610.04272) | Offline-MOPD / MOPD | 2026-10 | - | arXiv |
+| [Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation](https://arxiv.org/abs/2612.36522) | MOPD-Bench | 2026-12 | [Code](https://github.com/aim-uofa/MOPD-Bench) | arXiv |
 
 ### 6️⃣ Skill and Experience Distillation for Self-Evolving Agents
 
@@ -210,6 +211,7 @@ Single-turn work, included **only** so the objectives used throughout this list 
 | [DeepSearch-World: Self-Distillation for Deep Search Agents in a Verifiable Environment](https://arxiv.org/abs/2607.07820) | DeepSearch-World | 2026-07 | - | arXiv |
 | [EasyOPD: An Easy-to-use On-Policy Distillation Framework for Large Language Models](https://arxiv.org/abs/2607.11012) | EasyOPD | 2026-07 | - | arXiv |
 | [More Methods, Better Agents? A Reality Check on Self-Distillation in Agentic Reinforcement Learning](https://arxiv.org/abs/2610.19789) | Self-Distillation-AgentRL | 2026-10 | [Code](https://github.com/aim-uofa/Self-Distillation-AgentRL) | arXiv |
+| [Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation](https://arxiv.org/abs/2612.36522) | MOPD-Bench | 2026-12 | [Code](https://github.com/aim-uofa/MOPD-Bench) | arXiv |
 
 ---
 
